@@ -1,0 +1,8 @@
+-- Create each measure separately in Power BI Desktop.
+Total Sales = SUM('gold_sales_summary'[total_sales_amount])
+
+Total Units = SUM('gold_sales_summary'[total_quantity_sold])
+
+Transactions = SUM('gold_sales_summary'[number_of_transactions])
+
+Avg Order Value = DIVIDE([Total Sales], [Transactions])
